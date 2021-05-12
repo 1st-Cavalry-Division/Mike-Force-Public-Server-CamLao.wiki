@@ -1,4 +1,4 @@
-![](https://github.com/1st-Cavalry-Division/Mike-Force-Public-Server/blob/main/assets/alt_1stCAV.png?raw=true)
+[![1st Cavalry Division 4th year logo](https://github.com/1st-Cavalry-Division/Mike-Force-Public-Server/blob/main/assets/alt_1stCAV.png?raw=true)](https://1stcavalry.org)
 # Welcome to the 1st Cavalry Division Public Mike Force Server Wiki!
 
 ***
