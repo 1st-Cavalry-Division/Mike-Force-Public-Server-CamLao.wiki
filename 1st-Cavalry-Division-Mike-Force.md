@@ -31,7 +31,7 @@
 * [Enhanced Movement Rework](https://steamcommunity.com/sharedfiles/filedetails/?id=2034363662)
 * [Enhanced Soundscape](https://steamcommunity.com/sharedfiles/filedetails/?id=825179978)
 
-# Teamspeak Infomration
+# TeamSpeak 3 Information
 First try copy & pasting this into a web browser to connect - ts3server://ts3.1stcavalry.org
 
 Assuming that fails to work:
