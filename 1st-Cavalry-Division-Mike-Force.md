@@ -24,6 +24,7 @@
 * [TFAR BETA](https://steamcommunity.com/sharedfiles/filedetails/?id=894678801)
 
 ### Allowed & Highly Encouraged
+* [TFAR BETA](https://steamcommunity.com/sharedfiles/filedetails/?id=894678801)
 * [CBA_A3](https://steamcommunity.com/workshop/filedetails/?id=450814997)
 * [DUI HUD](https://steamcommunity.com/workshop/filedetails/?id=1638341685)
 * [Enhanced Movement](https://steamcommunity.com/workshop/filedetails/?id=333310405)
